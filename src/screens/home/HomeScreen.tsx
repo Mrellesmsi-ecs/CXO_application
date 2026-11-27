@@ -12,11 +12,11 @@ import FadeInView from "../../components/common/FadeInView";
 import GradientText from "../../components/common/GradientText";
 import { About } from "./About";
 import { Conference } from "./Conference";
-import { Sponsors } from "./Sponsors";
-
+import Sponsors from "./Sponsors";
+import { Speakers } from "./Speakers";
 const CYAN = "#14DFFF";
 const PURPLE = "#6A0DFF";
-
+console.log("Sponsors is:", typeof Sponsors, Sponsors);
 export default function HomeScreen() {
   // ---- ALL hooks first, no returns above this block ----
   const { width } = useWindowDimensions();
@@ -132,6 +132,16 @@ export default function HomeScreen() {
       <FadeInView delay={200}>
         <View className=" items-center px-6 pt-20">
           <Conference />
+        </View>
+      </FadeInView>
+      <FadeInView delay={200}>
+        <View className="w-full pt-10">
+          <Sponsors />
+        </View>
+      </FadeInView>
+      <FadeInView delay={200}>
+        <View className="w-full pt-10">
+          <Speakers />
         </View>
       </FadeInView>
     </Layout>
